@@ -38,3 +38,7 @@ body{
     gap: 10px;
     align-items: center;
 }
+.categories{
+    display: flex;
+    padding: 10px;
+}
